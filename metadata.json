@@ -1,0 +1,6 @@
+{
+  "name": "ResumeIQ",
+  "description": "Premium resume analyzer and job recommender with ATS scoring and career insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Resume Analysis", "Data Visualization", "Resume Parsing"]
+}
